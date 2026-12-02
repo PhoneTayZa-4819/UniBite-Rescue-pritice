@@ -55,7 +55,7 @@
 .chapter__aside { right: var(--gutter); width: min(22vw, 300px); }
 .chapter__title { font-size: clamp(2.1rem, 3vw, 3.7rem); margin-bottom: 20px; }
 .chapter[data-chapter="0"] .chapter__title { font-size: clamp(2.3rem, 3.4vw, 4.1rem); }
-.chapter__body { font-size: clamp(1rem, .9rem + .3vw, 1.16rem); line-height: 1.55; opacity: .9; max-width: 40ch; }
+.chapter__body { font-size: clamp(1rem, .9rem + .3vw, 1.16rem); line-height: 1.55; opacity: .9; max-width: min(34ch, 100%); }
 .chapter .btn { margin-top: 26px; pointer-events: auto; }
 
 /* reveal animation per chapter (state classes are set from hero.js) */
