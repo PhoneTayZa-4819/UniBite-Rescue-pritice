@@ -1,0 +1,359 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>UniBite Rescue — Campus Surplus Food &amp; Gear Marketplace</title>
+  <meta name="description" content="Rescue end-of-day campus canteen meals, bakery items and study gear at 40–60% off. Reserve online, pay by PromptPay QR, card or cash, and skip the line at pickup.">
+  <meta name="theme-color" content="#1c1917">
+  <meta property="og:title" content="UniBite Rescue — Campus Surplus Food & Gear Marketplace">
+  <meta property="og:description" content="Live 40–60% student discounts on surplus canteen meals, bakery items and study gear.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/og-cover.jpg">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/syne-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/dm-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/hero.css">
+  <link rel="stylesheet" href="css/menu.css">
+  <link rel="stylesheet" href="css/sections.css">
+  <link rel="stylesheet" href="css/overlays.css">
+  <link rel="stylesheet" href="css/print.css" media="print">
+</head>
+<body>
+  <!-- Icon sprite (original line icons) -->
+  <svg class="sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-bag" viewBox="0 0 24 24"><path d="M5 8h14l-1.2 11.2a2 2 0 0 1-2 1.8H8.2a2 2 0 0 1-2-1.8L5 8Z"/><path d="M9 10V7a3 3 0 0 1 6 0v3"/></symbol>
+    <symbol id="i-receipt" viewBox="0 0 24 24"><path d="M6 3h12v18l-2-1.4-2 1.4-2-1.4-2 1.4-2-1.4L6 21V3Z"/><path d="M9 8h6M9 12h6M9 16h3"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 7h16M10 7V4h4v3M6.5 7l1 13h9l1-13"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11Z"/><circle cx="12" cy="10" r="2.4"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M5 19C5 10 10 5 20 4c0 10-5 15-13 15"/><path d="M5 19c3-4 6-7 10-9"/></symbol>
+    <symbol id="i-arrow-down" viewBox="0 0 24 24"><path d="M12 4v15M6 13l6 6 6-6"/></symbol>
+    <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-qr" viewBox="0 0 24 24"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4z"/><path d="M14 14h2v2h-2zM18 14h2M14 18h2v2M18 18h2v2h-2"/></symbol>
+    <symbol id="i-cash" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="2"/><circle cx="12" cy="12" r="2.6"/><path d="M6.5 9.5v5M17.5 9.5v5"/></symbol>
+    <symbol id="i-card" viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="M3 10h18M7 15h4"/></symbol>
+    <symbol id="i-debit" viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="M3 9.5h18"/><circle cx="16.5" cy="14.5" r="1.8"/><path d="M6.5 14.5h4"/></symbol>
+    <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 3 5 13.5h6L10 21l8-10.5h-6L13 3Z"/></symbol>
+    <symbol id="i-print" viewBox="0 0 24 24"><path d="M7 9V4h10v5M7 17H5a1 1 0 0 1-1-1v-6a1 1 0 0 1 1-1h14a1 1 0 0 1 1 1v6a1 1 0 0 1-1 1h-2"/><path d="M7 14h10v6H7z"/></symbol>
+    <symbol id="i-sort" viewBox="0 0 24 24"><path d="M7 4v16M3.5 16.5 7 20l3.5-3.5M17 20V4M13.5 7.5 17 4l3.5 3.5"/></symbol>
+    <symbol id="i-sparkle" viewBox="0 0 24 24"><path d="M12 3c.8 4.6 2.4 6.2 7 7-4.6.8-6.2 2.4-7 7-.8-4.6-2.4-6.2-7-7 4.6-.8 6.2-2.4 7-7Z"/></symbol>
+  </svg>
+
+  <a class="skip-link" href="#menu">Skip to the rescue menu</a>
+
+  <header class="site-header" data-header>
+    <a class="brand" href="#top" aria-label="UniBite Rescue, back to top">
+      <svg class="brand__mark" viewBox="0 0 40 40" aria-hidden="true">
+        <circle cx="20" cy="20" r="19" fill="#1c1917"/>
+        <path d="M9 20a11 11 0 0 1 22 0Z" fill="#e8a923"/>
+        <path d="M7.5 22c6-5 19-5 25 0-6 6.5-19 6.5-25 0Z" fill="#0f8a5f"/>
+        <path d="M12 22.6c5-2 11-2 16 0" stroke="#f6ecd9" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+      </svg>
+      <span class="brand__word">UniBite<span>Rescue</span></span>
+    </a>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="#story">Story</a>
+      <a href="#menu">Rescue Menu</a>
+      <a href="#how">Pickup</a>
+      <a href="#impact">Impact</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" type="button" data-open-receipts aria-label="My receipts">
+        <svg class="ico" aria-hidden="true"><use href="#i-receipt"/></svg>
+        <span class="icon-btn__label">Receipts</span>
+        <span class="count-badge" data-receipt-count hidden>0</span>
+      </button>
+      <button class="icon-btn icon-btn--bag" type="button" data-open-cart aria-label="Open pickup bag">
+        <svg class="ico" aria-hidden="true"><use href="#i-bag"/></svg>
+        <span class="icon-btn__label">Pickup Bag</span>
+        <span class="count-badge count-badge--gold" data-cart-count hidden>0</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ============ HERO: 5 scroll-locked chapters ============ -->
+    <section class="hero" id="story" aria-label="How UniBite Rescue works, in five chapters" data-hero>
+      <div class="hero__sticky">
+        <div class="hero__bg" aria-hidden="true"></div>
+        <canvas class="hero__canvas" aria-hidden="true" data-hero-canvas></canvas>
+        <div class="hero__vignette" aria-hidden="true"></div>
+
+        <div class="hero__loader" data-hero-loader role="status" aria-live="polite">
+          <span class="hero__loader-ring" aria-hidden="true"></span>
+          <span data-hero-loader-text>Plating the rescue box… 0%</span>
+        </div>
+
+        <ol class="chapters" data-chapters>
+          <li class="chapter" data-chapter="0">
+            <div class="chapter__copy">
+              <p class="kicker"><span>01</span> The campus problem</p>
+              <h1 class="display chapter__title">Every evening, good food goes in the bin.</h1>
+              <p class="chapter__body">When the canteens close, trays of fresh rice dishes, curries and pastries are cleared away — not because they’re bad, but because nobody is there to buy them.</p>
+            </div>
+            <aside class="chapter__aside">
+              <p class="big-stat"><span class="big-stat__num">≈120<small>kg</small></span><span class="big-stat__label">of edible surplus across six canteens on a typical evening*</span></p>
+              <p class="footnote">*Illustrative figure for this concept demo.</p>
+            </aside>
+          </li>
+          <li class="chapter" data-chapter="1">
+            <div class="chapter__copy">
+              <p class="kicker"><span>02</span> The rescue drop</p>
+              <h2 class="display chapter__title">Surplus drops live at <em>40–60%</em> off.</h2>
+              <p class="chapter__body">Stalls list what’s left before closing. Students see it instantly — real price, rescue price and exactly how many portions remain.</p>
+            </div>
+            <aside class="chapter__aside">
+              <ul class="drop-list" aria-label="Example live drops">
+                <li><span>Basil Chicken Rice</span><s>฿60</s><b>฿30</b></li>
+                <li><span>Pandan Custard Buns</span><s>฿45</s><b>฿22</b></li>
+                <li><span>Cold Brew Coffee</span><s>฿60</s><b>฿30</b></li>
+              </ul>
+              <p class="live-pill"><span class="live-dot" aria-hidden="true"></span> Live until stalls close</p>
+            </aside>
+          </li>
+          <li class="chapter" data-chapter="2">
+            <div class="chapter__copy">
+              <p class="kicker"><span>03</span> Layer by layer quality</p>
+              <h2 class="display chapter__title">Same kitchen. Same fresh food. Just later.</h2>
+              <p class="chapter__body">Every box is packed from today’s batch — jasmine rice, wok-fried mains, crisp greens and bakery items baked this morning — and checked by the stall before it’s listed.</p>
+            </div>
+            <aside class="chapter__aside">
+              <ul class="check-list">
+                <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg> Cooked today</li>
+                <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg> Packed at close</li>
+                <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg> Temperature-checked</li>
+                <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg> Allergens labelled</li>
+              </ul>
+            </aside>
+          </li>
+          <li class="chapter" data-chapter="3">
+            <div class="chapter__copy">
+              <p class="kicker"><span>04</span> Instant pickup flow</p>
+              <h2 class="display chapter__title">Reserve online. Skip the line.</h2>
+              <p class="chapter__body">Pay with PromptPay QR, credit or debit card — or cash at the counter. Show your digital receipt, grab your sealed box, go.</p>
+            </div>
+            <aside class="chapter__aside">
+              <ol class="step-list">
+                <li><b>1</b><span>Reserve<small>about 10 seconds</small></span></li>
+                <li><b>2</b><span>Pay<small>QR · card · cash</small></span></li>
+                <li><b>3</b><span>Pick up<small>show your receipt</small></span></li>
+              </ol>
+            </aside>
+          </li>
+          <li class="chapter" data-chapter="4">
+            <div class="chapter__copy">
+              <p class="kicker"><span>05</span> Campus impact</p>
+              <h2 class="display chapter__title">Small bites. Big campus impact.</h2>
+              <p class="chapter__body">Every rescued box is a meal eaten instead of wasted — and money back in a student’s pocket.</p>
+              <a class="btn btn--gold" href="#menu">Open tonight’s rescue menu <svg class="ico" aria-hidden="true"><use href="#i-arrow-down"/></svg></a>
+            </div>
+            <aside class="chapter__aside">
+              <dl class="impact-mini" data-impact-mini>
+                <div><dt>Meals rescued</dt><dd data-impact="meals">0</dd></div>
+                <div><dt>THB saved</dt><dd data-impact="thb">0</dd></div>
+                <div><dt>kg waste prevented</dt><dd data-impact="kg">0</dd></div>
+              </dl>
+            </aside>
+          </li>
+        </ol>
+
+        <nav class="hero__rail" aria-label="Story chapters">
+          <ol>
+            <li><button type="button" data-goto-chapter="0"><span>01</span> Problem</button></li>
+            <li><button type="button" data-goto-chapter="1"><span>02</span> Drop</button></li>
+            <li><button type="button" data-goto-chapter="2"><span>03</span> Quality</button></li>
+            <li><button type="button" data-goto-chapter="3"><span>04</span> Pickup</button></li>
+            <li><button type="button" data-goto-chapter="4"><span>05</span> Impact</button></li>
+          </ol>
+          <div class="hero__progress" aria-hidden="true"><span data-hero-progress></span></div>
+        </nav>
+
+        <p class="hero__scroll-cue" aria-hidden="true">Scroll to rescue <svg class="ico"><use href="#i-arrow-down"/></svg></p>
+      </div>
+    </section>
+
+    <!-- ============ Live ticker ============ -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker__track">
+        <span>Live rescue drop</span><span>40–60% off</span><span>ENG-3 canteen closes 19:30</span><span>Fresh bakery at LIB-1</span><span>Reserve · pay · skip the line</span><span>Zero-waste campus</span>
+        <span>Live rescue drop</span><span>40–60% off</span><span>ENG-3 canteen closes 19:30</span><span>Fresh bakery at LIB-1</span><span>Reserve · pay · skip the line</span><span>Zero-waste campus</span>
+      </div>
+    </div>
+
+    <!-- ============ Rescue menu ============ -->
+    <section class="menu" id="menu" aria-labelledby="menu-title">
+      <div class="wrap">
+        <div class="menu__head">
+          <div>
+            <p class="kicker kicker--light"><span class="live-dot" aria-hidden="true"></span> Live now</p>
+            <h2 class="display section-title" id="menu-title">Tonight’s Rescue&nbsp;Menu</h2>
+            <p class="section-lede">Surplus from campus canteens, bakeries and the co-op store. Tap any item for pickup details.</p>
+          </div>
+          <dl class="menu__stats">
+            <div><dt>Live rescues</dt><dd data-stat="live">0</dd></div>
+            <div><dt>Avg. discount</dt><dd data-stat="discount">0%</dd></div>
+            <div><dt>Waste you can stop</dt><dd data-stat="kg">0 kg</dd></div>
+          </dl>
+        </div>
+
+        <div class="toolbar" role="search">
+          <div class="filters" role="group" aria-label="Filter by category" data-filters></div>
+          <div class="toolbar__right">
+            <label class="search">
+              <span class="sr-only">Search the rescue menu</span>
+              <svg class="ico" aria-hidden="true"><use href="#i-search"/></svg>
+              <input type="search" placeholder="Search meals, stalls, buildings…" autocomplete="off" data-search>
+              <button type="button" class="search__clear" data-search-clear aria-label="Clear search" hidden><svg class="ico" aria-hidden="true"><use href="#i-close"/></svg></button>
+            </label>
+            <label class="sort">
+              <svg class="ico" aria-hidden="true"><use href="#i-sort"/></svg>
+              <span class="sr-only">Sort by</span>
+              <select data-sort>
+                <option value="ending">Ending soonest</option>
+                <option value="discount">Biggest discount</option>
+                <option value="price">Lowest price</option>
+                <option value="waste">Most waste saved</option>
+              </select>
+            </label>
+          </div>
+        </div>
+        <p class="results-note" data-results-note aria-live="polite"></p>
+
+        <ul class="grid" data-grid></ul>
+        <div class="empty" data-empty hidden>
+          <p class="display">Nothing matches that.</p>
+          <p>Try another search or category — new drops land every evening.</p>
+          <button type="button" class="btn btn--ghost-light" data-reset-filters>Show all rescues</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ How pickup works ============ -->
+    <section class="how" id="how" aria-labelledby="how-title">
+      <div class="wrap">
+        <p class="kicker"><span>04</span> Instant pickup flow</p>
+        <h2 class="display section-title" id="how-title">From “last portion” to lunch box in three taps.</h2>
+        <ol class="how__steps">
+          <li>
+            <span class="how__num">01</span>
+            <h3>Reserve</h3>
+            <p>Add rescues to your Pickup Bag. Stock is held the moment you pay, so nobody else grabs your box.</p>
+          </li>
+          <li>
+            <span class="how__num">02</span>
+            <h3>Pay your way</h3>
+            <p>PromptPay QR, credit card, debit card — or reserve now and pay cash at the counter.</p>
+          </li>
+          <li>
+            <span class="how__num">03</span>
+            <h3>Skip the line</h3>
+            <p>Show your digital receipt and pickup code at the stall. Receipts stay saved under “My Receipts”.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ Impact ============ -->
+    <section class="impact" id="impact" aria-labelledby="impact-title">
+      <div class="wrap">
+        <div class="impact__head">
+          <p class="kicker kicker--emerald"><span>05</span> Campus impact</p>
+          <h2 class="display section-title" id="impact-title">Rescued this semester</h2>
+          <p class="section-lede">Campus pilot totals (demo data) plus every rescue you complete on this device.</p>
+        </div>
+        <dl class="impact__grid">
+          <div class="impact__card">
+            <dt>Meals &amp; items rescued</dt>
+            <dd data-impact="meals">0</dd>
+            <p class="impact__yours">You: <b data-impact-yours="meals">0</b></p>
+          </div>
+          <div class="impact__card impact__card--gold">
+            <dt>THB saved by students</dt>
+            <dd data-impact="thb">0</dd>
+            <p class="impact__yours">You: <b data-impact-yours="thb">฿0</b></p>
+          </div>
+          <div class="impact__card impact__card--emerald">
+            <dt>kg of waste prevented</dt>
+            <dd data-impact="kg">0</dd>
+            <p class="impact__yours">You: <b data-impact-yours="kg">0 kg</b></p>
+          </div>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap site-footer__inner">
+      <div>
+        <p class="brand__word brand__word--footer">UniBite<span>Rescue</span></p>
+        <p class="site-footer__note">A hackathon concept demo. Payments are simulated — no real money moves and card details never leave your browser. All imagery is generated in code.</p>
+      </div>
+      <div class="site-footer__actions">
+        <button type="button" class="btn btn--ghost-light btn--sm" data-open-receipts>My receipts</button>
+        <button type="button" class="btn btn--ghost-light btn--sm" data-reset-demo>Reset demo data</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============ Product detail ============ -->
+  <dialog class="modal product-modal" data-product-modal aria-labelledby="pm-title">
+    <div class="modal__panel" data-product-body></div>
+  </dialog>
+
+  <!-- ============ Pickup bag drawer ============ -->
+  <dialog class="drawer" data-cart-drawer aria-labelledby="cart-title">
+    <div class="drawer__panel">
+      <header class="drawer__head">
+        <h2 class="drawer__title" id="cart-title"><svg class="ico" aria-hidden="true"><use href="#i-bag"/></svg> Pickup Bag</h2>
+        <button type="button" class="icon-btn icon-btn--plain" data-close aria-label="Close pickup bag"><svg class="ico" aria-hidden="true"><use href="#i-close"/></svg></button>
+      </header>
+      <div class="drawer__body" data-cart-body></div>
+      <footer class="drawer__foot" data-cart-foot></footer>
+    </div>
+  </dialog>
+
+  <!-- ============ Checkout ============ -->
+  <dialog class="modal checkout" data-checkout aria-labelledby="co-title">
+    <form class="modal__panel checkout__panel" data-checkout-form novalidate></form>
+  </dialog>
+
+  <!-- ============ Receipt ============ -->
+  <dialog class="modal receipt-modal" data-receipt-modal aria-labelledby="rc-title">
+    <div class="modal__panel receipt-modal__panel" data-receipt-body></div>
+  </dialog>
+
+  <!-- ============ My receipts drawer ============ -->
+  <dialog class="drawer" data-receipts-drawer aria-labelledby="receipts-title">
+    <div class="drawer__panel">
+      <header class="drawer__head">
+        <h2 class="drawer__title" id="receipts-title"><svg class="ico" aria-hidden="true"><use href="#i-receipt"/></svg> My Receipts</h2>
+        <button type="button" class="icon-btn icon-btn--plain" data-close aria-label="Close my receipts"><svg class="ico" aria-hidden="true"><use href="#i-close"/></svg></button>
+      </header>
+      <div class="drawer__body" data-receipts-body></div>
+    </div>
+  </dialog>
+
+  <div class="toasts" data-toasts role="status" aria-live="polite" aria-atomic="false"></div>
+
+  <noscript><p class="noscript">UniBite Rescue needs JavaScript for the live menu, pickup bag and checkout.</p></noscript>
+
+  <script src="js/utils.js" defer></script>
+  <script src="js/data.js" defer></script>
+  <script src="js/store.js" defer></script>
+  <script src="js/hero.js" defer></script>
+  <script src="js/menu.js" defer></script>
+  <script src="js/product-modal.js" defer></script>
+  <script src="js/cart.js" defer></script>
+  <script src="js/checkout.js" defer></script>
+  <script src="js/receipts.js" defer></script>
+  <script src="js/impact.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

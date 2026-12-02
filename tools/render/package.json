@@ -1,0 +1,15 @@
+{
+  "name": "unibite-rescue-render",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Offline renderer that generates the IP-free 3D WebP frames and product images for UniBite Rescue.",
+  "scripts": {
+    "hero": "node render.mjs hero",
+    "products": "node render.mjs products",
+    "preview": "node render.mjs preview",
+    "all": "node render.mjs hero && node render.mjs products"
+  },
+  "dependencies": {
+    "three": "0.169.0"
+  }
+}
